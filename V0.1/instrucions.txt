@@ -1,0 +1,54 @@
+registers:
+    a
+    b
+    x
+    y
+
+
+;math
+
+add (operator 1), (opperator 2) (store place)
+sub (operator 1), (opperator 2) (store place)
+multi (operator 1), (opperator 2) (store place)
+divide (operator 1), (opperator 2) (store place)
+
+;data movement
+
+mov (from), (to) 
+ldi (#), (to)
+
+;printing
+
+print (what of)
+
+;reading
+
+read (to place)
+
+;logic
+
+if (operator 1) (=, <, > !=) (operator 2)
+doyes (code)
+dono (rest of code)
+exitdo ; exit do
+
+;storeing
+
+load (.basel locasion)
+store (name)
+
+
+;mode
+
+ MODE (mode)
+ stop? 
+ LQTY
+
+
+ ;function markers store their location; execution falls through the body
+ ;call is a one-way jump to the stored marker (there is no automatic return)
+ call (funcx, funcy, funcz)
+ funcx
+ funcy
+ funcz
+ recall

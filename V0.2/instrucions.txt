@@ -1,0 +1,57 @@
+registers:
+    a
+    b
+    c
+    d
+    x
+    y
+
+
+;math
+
+add (operator 1), (opperator 2) (store place)
+sub (operator 1), (opperator 2) (store place)
+multi (operator 1), (opperator 2) (store place)
+divide (operator 1), (opperator 2) (store place)
+
+;data movement
+
+mov (from), (to) 
+ldi (#), (to)
+
+;printing
+
+print (what of)
+
+;reading
+
+read (to place)
+
+;logic
+
+if (operator 1) (=, <, > !=) (operator 2)
+doyes (code)
+exitdo ; exit do
+
+;storeing
+
+load (.basel)
+store (name)
+
+
+;mode
+
+ MODE (mode)
+ stop? 
+ LQTY
+
+
+; funcsions
+
+ funcx
+ funcy
+ funcz
+ recall
+
+ ;comment
+ use ";" to comment one line each add space after

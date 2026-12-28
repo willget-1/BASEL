@@ -1,0 +1,35 @@
+ldi
+william is the best
+x
+funcx
+print
+x
+ldi
+1
+y
+add
+y
+z
+z
+; number below
+ldi
+5000
+a
+if
+z
+<
+a
+doyes
+call
+funcx
+exitdo
+ldi
+done
+b
+print
+b
+ldi
+done
+b
+print
+b
