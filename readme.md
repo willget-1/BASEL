@@ -244,3 +244,10 @@ instruction that caused the error.
 Invalid or missing operands, unknown instructions, invalid registers, malformed
 conditional blocks, missing functions, and division by zero are reported as
 BASEL errors. Loop quantities must be non-negative integers.
+
+
+
+
+## The other BASEL
+
+I was not aware of the other basel coding language - BASEL (Buffering Architecture SpEcification Language) - when I started on this project. And in no way am I affiliated with them.
